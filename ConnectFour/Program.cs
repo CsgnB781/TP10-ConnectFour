@@ -1,4 +1,5 @@
 using ConnectFour.Components;
+using ConnectFour;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -6,6 +7,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
 
+
+builder.Services.AddSingleton<GameState>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

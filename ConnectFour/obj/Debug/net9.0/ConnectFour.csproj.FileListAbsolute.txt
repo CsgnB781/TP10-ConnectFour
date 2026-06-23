@@ -66,8 +66,6 @@ C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\6ii06pva
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\dr6inovmem-{0}-h1s4sie4z3-h1s4sie4z3.gz
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\x22qwsza79-{0}-63fj8s7r0e-63fj8s7r0e.gz
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\127ln78bqb-{0}-0j3bgjxly4-0j3bgjxly4.gz
-C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\8t7ubqbmk6-{0}-6bjtlm18e6-6bjtlm18e6.gz
-C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\qps0edvuu1-{0}-6bjtlm18e6-6bjtlm18e6.gz
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\staticwebassets.build.json.cache
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\staticwebassets.development.json
@@ -78,3 +76,6 @@ C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\refint\ConnectFour.
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\ConnectFour.pdb
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\ConnectFour.genruntimeconfig.cache
 C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\ref\ConnectFour.dll
+C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\ConnectFour.sourcelink.json
+C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\8t7ubqbmk6-{0}-6bjtlm18e6-6bjtlm18e6.gz
+C:\Users\Beyza\TP10-ConnectFour\ConnectFour\obj\Debug\net9.0\compressed\qps0edvuu1-{0}-6bjtlm18e6-6bjtlm18e6.gz
